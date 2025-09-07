@@ -1,4 +1,4 @@
-namespace SupermarketCheckout.Domain.Interfaces;
+namespace SupermarketCheckout.Services.Interfaces;
 
 public interface ICheckout
 {

@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\SupermarketCheckout.Domain\SupermarketCheckout.Domain.csproj" />
+      <ProjectReference Include="..\SupermarketCheckout.Infrastructure\SupermarketCheckout.Infrastructure.csproj" />
+    </ItemGroup>
+
+</Project>
